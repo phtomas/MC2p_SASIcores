@@ -1,6 +1,0 @@
-# IAlab2 DEV-JOBS-03 artifact manifest; request MC2P-ASO-15-quartus-compile-g4
-233c14aafdac33a55d90a93281e704333b60dc424a8d3e1663dda980ff6e4637  build/quartus-out/aso_mc2p.fit.rpt
-c1ee3754dfa01c15503ee53c50e7320d0fc268353d1f688c7a470c3a37f3598d  build/quartus-out/aso_mc2p.sta.rpt
-858d4df6e52fe8fafe50e4b4dad511e6eb36ce9cd7a1c2ea0c7b333fe2cefe42  build/quartus-out/aso_mc2p.rbf
-6ea8c4c08bd14b5f32f2594812ecf126604d607c287aec1f060377451232d0a8  build/quartus-out/aso_mc2p.sof
-76a76d1f99540b5be5997be28e050097ab1de01aef07a24631b3e0511057123c  build/quartus-out/quartus.log
